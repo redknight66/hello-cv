@@ -8,8 +8,8 @@
 const APP = {
 
   // ---------- About your app ----------
-  title: "CHANGE_ME: your app's name",
-  purpose: "CHANGE_ME: one sentence. Who is it for, and what does it help them decide?",
+  title: "Automated Inventory",
+  purpose: "To streamline the process of cataloging and eventually tracking residents belongings in a  group home.",
 
   // ---------- Test mode ----------
   // true  = while you test (Project 3 Part 3). Your features are hidden, and
@@ -40,21 +40,22 @@ const APP = {
   guide: { on: false, tooDarkBelow: 60, tooBlurryBelow: 40, moveCloserBelow: 0.02 },
 
   // Best photo: keep the best picture so far (highest confidence), with a Save button.
-  bestPhoto: { on: false },
+  bestPhoto: { on: true },
 
   // ---------- Classification only ----------
 
   // A message for each class. Use your own class names, exactly as in classes.json.
-  messages: {
-    on: false,
-    text: {
-      "CHANGE_ME class name": "CHANGE_ME: what the user should do",
-      "CHANGE_ME other class": "CHANGE_ME: what the user should do",
-    },
+ messages: {
+  on: false,
+  text: {
+    "B": "Buttons",
+    "P": "Plain",
+    "O": "Other",
   },
+},
 
   // Results history: list the last few answers with their confidence.
-  history: { on: false, size: 5 },
+  history: { on: true, size: 20 },
 
   // ---------- Detection only ----------
 
