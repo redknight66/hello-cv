@@ -1,0 +1,19 @@
+{
+  "task": "classification",
+  "best_run": "augmentation",
+  "base_model": "MobileNetV2",
+  "image_size": 224,
+  "resize": "pad",
+  "pad_color": [
+    0,
+    0,
+    0
+  ],
+  "input": "RGB pixels 0-255",
+  "classes": [
+    "B",
+    "O",
+    "P"
+  ],
+  "test_accuracy": 0.7
+}
